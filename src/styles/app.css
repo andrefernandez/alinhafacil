@@ -1,0 +1,1263 @@
+/* ==========================================================================
+   Alinha Face — Component & Layout Styles (Strictly Magentix Studio DESIGN.md)
+   ========================================================================== */
+
+/* ---------- Floating Glass Navigation Capsule ---------- */
+.nav-wrapper {
+  position: fixed;
+  top: 16px;
+  left: 0;
+  right: 0;
+  z-index: 40;
+  display: flex;
+  justify-content: center;
+  padding: 0 24px;
+  pointer-events: none;
+}
+
+.nav-capsule {
+  pointer-events: auto;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 8px;
+  height: 58px;
+  background-color: var(--color-nav-glass);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-ambient);
+  backdrop-filter: var(--blur-nav);
+  -webkit-backdrop-filter: var(--blur-nav);
+  max-width: 100%;
+}
+
+.nav-logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+  height: 42px;
+  padding: 0 12px 0 8px;
+  border-radius: var(--radius-md);
+  color: var(--color-ink);
+  max-width: 180px;
+  transition: opacity 150ms ease, box-shadow 150ms ease;
+}
+
+.nav-logo:hover {
+  opacity: 0.78;
+}
+
+.nav-logo:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-cyan);
+}
+
+.nav-logo-second {
+  color: var(--color-muted);
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 14px;
+  border-radius: var(--radius-md);
+  font-family: var(--font-sans);
+  font-size: 15px;
+  font-weight: 400;
+  line-height: 21px;
+  letter-spacing: 0.075px;
+  color: var(--color-ink);
+  background-color: transparent;
+  transition: background-color 180ms ease, box-shadow 180ms ease, opacity 150ms ease;
+}
+
+.nav-link:hover {
+  background-color: var(--color-ink-tint);
+}
+
+.nav-link.is-active {
+  background-color: var(--color-active-pill);
+  box-shadow: var(--shadow-pill);
+}
+
+.nav-link:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-cyan);
+}
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: 4px;
+}
+
+.nav-icon-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 42px;
+  height: 42px;
+  border: none;
+  border-radius: var(--radius-md);
+  background-color: transparent;
+  color: var(--color-ink);
+  cursor: pointer;
+  transition: background-color 160ms ease, box-shadow 160ms ease;
+}
+
+.nav-icon-btn:hover {
+  background-color: var(--color-ink-tint);
+}
+
+.nav-icon-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-cyan);
+}
+
+.nav-cta-compact {
+  height: 42px;
+  padding: 0 16px;
+}
+
+.nav-mobile-toggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 48px;
+  height: 42px;
+  border: none;
+  border-radius: var(--radius-md);
+  background-color: transparent;
+  color: var(--color-ink);
+  cursor: pointer;
+}
+
+.nav-mobile-toggle:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-cyan);
+}
+
+.nav-mobile-drawer {
+  position: fixed;
+  top: 84px;
+  left: 24px;
+  right: 24px;
+  z-index: 39;
+  padding: 16px;
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-ambient);
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.nav-mobile-drawer .nav-link {
+  justify-content: flex-start;
+  width: 100%;
+}
+
+/* ---------- Hero Section (Centered Editorial Column + Isometric Showcase) ---------- */
+.hero-section {
+  padding: 152px 0 64px;
+}
+
+.hero-inner {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+}
+
+.hero-headline {
+  margin-top: 28px;
+  max-width: 820px;
+}
+
+.hero-lead {
+  margin-top: 24px;
+  max-width: 650px;
+  color: var(--color-ink-70);
+}
+
+.hero-ctas {
+  margin-top: 34px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.hero-visual-stage {
+  margin-top: 56px;
+  width: 100%;
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-ambient);
+  padding: 14px;
+}
+
+.hero-visual-well {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-surface);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-art-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: var(--art-filter);
+  transition: filter 220ms ease;
+}
+
+.hero-badges-row {
+  margin-top: 12px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 12px;
+  text-align: left;
+}
+
+.hero-step-tile {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 16px 20px;
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+}
+
+.hero-step-meta {
+  color: var(--color-muted);
+}
+
+.hero-trust-strip {
+  margin-top: 16px;
+  width: 100%;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 16px;
+  text-align: left;
+}
+
+.hero-trust-card {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 20px 24px;
+}
+
+.hero-trust-sub {
+  color: var(--color-muted);
+  margin-top: 4px;
+}
+
+/* ---------- Editorial Marquee ---------- */
+.marquee-band {
+  padding: 28px 0;
+  overflow: hidden;
+}
+
+.marquee-inner {
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 24px;
+}
+
+.marquee-capsule {
+  overflow: hidden;
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-xl);
+  padding: 14px 0;
+  mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+  -webkit-mask-image: linear-gradient(to right, transparent, black 8%, black 92%, transparent);
+}
+
+.marquee-track {
+  display: flex;
+  align-items: center;
+  gap: 28px;
+  width: max-content;
+  animation: marquee-scroll 34s linear infinite;
+}
+
+.marquee-track:hover {
+  animation-play-state: paused;
+}
+
+.marquee-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 28px;
+  color: var(--color-ink);
+  white-space: nowrap;
+}
+
+.marquee-sep {
+  color: var(--color-muted);
+  font-size: 11px;
+}
+
+@keyframes marquee-scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+/* ---------- Manifesto & Metrics (#sobre) ---------- */
+.manifesto-head {
+  max-width: 920px;
+}
+
+.manifesto-copy {
+  margin-top: 24px;
+}
+
+.manifesto-muted {
+  color: var(--color-muted);
+}
+
+.metrics-grid {
+  margin-top: 48px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+}
+
+.metric-card {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 200px;
+}
+
+.metric-label {
+  margin-top: 20px;
+  color: var(--color-muted);
+  max-width: 240px;
+}
+
+/* ---------- Procedures Catalog (#procedimentos — DESIGN.md card-3) ---------- */
+.section-header-row {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 32px;
+  flex-wrap: wrap;
+}
+
+.section-header-copy {
+  max-width: 620px;
+}
+
+.section-header-title {
+  margin-top: 16px;
+}
+
+.section-header-sub {
+  margin-top: 14px;
+  color: var(--color-muted);
+}
+
+.filter-bar {
+  margin-top: 32px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-wrap: wrap;
+}
+
+.filter-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 42px;
+  padding: 0 16px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  background-color: var(--color-surface-raised);
+  color: var(--color-muted);
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 400;
+  letter-spacing: 0.075px;
+  cursor: pointer;
+  transition: background-color 160ms ease, color 160ms ease, box-shadow 160ms ease;
+}
+
+.filter-btn:hover {
+  color: var(--color-ink);
+  background-color: var(--color-ink-tint);
+}
+
+.filter-btn.is-active {
+  background-color: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-text);
+}
+
+.filter-btn:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-cyan);
+}
+
+.procedures-grid {
+  margin-top: 28px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+}
+
+/* card-3 recipe: 22px white card, 12px padding, 16px raised art well */
+.procedure-card {
+  padding: 12px;
+  display: flex;
+  flex-direction: column;
+  cursor: pointer;
+  text-align: left;
+  border: 1px solid transparent;
+  width: 100%;
+}
+
+.procedure-card:hover {
+  transform: translateY(-3px);
+}
+
+.procedure-card:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-cyan);
+}
+
+.procedure-well {
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.procedure-well img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: var(--art-filter);
+  transition: transform 320ms ease, filter 220ms ease;
+}
+
+.procedure-card:hover .procedure-well img {
+  transform: scale(1.03);
+}
+
+.procedure-content {
+  padding: 18px 10px 12px;
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+}
+
+.procedure-meta-row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+}
+
+.procedure-category-text {
+  color: var(--color-muted);
+}
+
+.procedure-title {
+  margin-top: 14px;
+}
+
+.procedure-body {
+  margin-top: 10px;
+  color: var(--color-muted);
+  flex: 1;
+}
+
+.procedure-footer {
+  margin-top: 20px;
+  padding-top: 14px;
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  color: var(--color-ink);
+}
+
+/* ---------- Journey / Process Split Showcase (DESIGN.md card-2) ---------- */
+.journey-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: 1fr 1.15fr;
+  gap: 28px;
+  align-items: stretch;
+}
+
+.journey-steps {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.journey-step-card {
+  padding: 24px 26px;
+  text-align: left;
+  border: 1px solid transparent;
+  cursor: pointer;
+  background-color: transparent;
+  border-radius: var(--radius-xl);
+  transition: background-color 200ms ease, box-shadow 200ms ease;
+}
+
+.journey-step-card:hover {
+  background-color: var(--color-ink-tint);
+}
+
+.journey-step-card.is-active {
+  background-color: var(--color-card-bg);
+  box-shadow: var(--shadow-ambient);
+}
+
+.journey-step-card:focus-visible {
+  outline: none;
+  box-shadow: var(--shadow-focus-cyan);
+}
+
+.journey-step-title {
+  margin-top: 12px;
+}
+
+.journey-step-body {
+  margin-top: 8px;
+  color: var(--color-muted);
+}
+
+/* card-2 oversized 64px rounded media panel + floating 24px white inset panel */
+.journey-media-panel {
+  position: relative;
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-3xl);
+  box-shadow: var(--shadow-ambient);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 460px;
+}
+
+.journey-media-panel img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  position: absolute;
+  inset: 0;
+  filter: var(--art-filter);
+}
+
+.journey-floating-dock {
+  position: relative;
+  z-index: 2;
+  margin-top: auto;
+  padding: 28px;
+}
+
+.journey-floating-card {
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-2xl);
+  box-shadow: var(--shadow-ambient);
+  padding: 18px 22px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.journey-deliverable-label {
+  color: var(--color-muted);
+  margin-top: 3px;
+}
+
+/* ---------- Differentials (#diferenciais — Pro-BS 2-col sticky + 4 cards) ---------- */
+.diff-layout {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.diff-sticky {
+  position: sticky;
+  top: 104px;
+}
+
+.diff-title {
+  margin-top: 18px;
+}
+
+.diff-desc {
+  margin-top: 18px;
+  color: var(--color-muted);
+}
+
+.diff-cta-wrap {
+  margin-top: 28px;
+}
+
+.diff-cards {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--grid-gap);
+}
+
+.diff-card {
+  padding: 32px;
+  display: grid;
+  grid-template-columns: 56px 1fr;
+  gap: 20px;
+  align-items: start;
+}
+
+.diff-num {
+  color: var(--color-muted);
+  padding-top: 4px;
+}
+
+.diff-card-body {
+  margin-top: 10px;
+  color: var(--color-muted);
+}
+
+.values-bar {
+  margin-top: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+/* ---------- Payment Modalities (#pagamentos — DESIGN.md card) ---------- */
+.payments-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+}
+
+.payment-card {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  min-height: 360px;
+}
+
+.payment-subtitle {
+  margin-top: 6px;
+  color: var(--color-muted);
+}
+
+.payment-title {
+  margin-top: 16px;
+}
+
+.payment-body {
+  margin-top: 12px;
+  color: var(--color-muted);
+}
+
+.payment-tags {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  flex: 1;
+  align-content: flex-start;
+}
+
+.payment-cta {
+  margin-top: 24px;
+  width: 100%;
+}
+
+/* ---------- Testimonials (Alinha Face real quotes, editorial Magentix style) ---------- */
+.testimonials-grid {
+  margin-top: 32px;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: var(--grid-gap);
+}
+
+.testimonial-card {
+  padding: 32px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  min-height: 290px;
+}
+
+.testimonial-quote {
+  margin-top: 20px;
+  font-style: italic;
+}
+
+.testimonial-meta {
+  margin-top: 28px;
+  padding-top: 16px;
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.testimonial-author {
+  color: var(--color-ink);
+}
+
+.testimonial-year {
+  color: var(--color-muted);
+}
+
+/* ---------- Contact Section (#contato — Pro-BS 2-col structure) ---------- */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 0.92fr 1.08fr;
+  gap: 56px;
+  align-items: start;
+}
+
+.contact-title {
+  margin-top: 16px;
+}
+
+.contact-desc {
+  margin-top: 16px;
+  color: var(--color-muted);
+}
+
+.contact-info-list {
+  margin-top: 32px;
+  display: flex;
+  flex-direction: column;
+}
+
+.contact-info-row {
+  display: grid;
+  grid-template-columns: 112px 1fr;
+  gap: 16px;
+  padding: 16px 0;
+  border-top: 1px solid var(--color-hairline);
+  align-items: baseline;
+}
+
+.contact-info-row:last-child {
+  border-bottom: 1px solid var(--color-hairline);
+}
+
+.contact-info-label {
+  color: var(--color-muted);
+}
+
+.contact-form-card {
+  padding: 36px;
+}
+
+.form-grid-2 {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 14px;
+}
+
+.form-stack {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.form-field {
+  display: flex;
+  flex-direction: column;
+  gap: 7px;
+}
+
+.form-label {
+  color: var(--color-muted);
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-md);
+  padding: 0 14px;
+  height: 46px;
+  font-size: 15px;
+  transition: border-color 150ms ease, box-shadow 150ms ease, background-color 150ms ease;
+}
+
+.form-textarea {
+  height: auto;
+  min-height: 108px;
+  padding: 12px 14px;
+  resize: vertical;
+  line-height: 1.5;
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  outline: none;
+  border-color: var(--color-focus-ring);
+  box-shadow: var(--shadow-focus-neutral);
+}
+
+.form-checkbox-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--color-muted);
+  cursor: pointer;
+}
+
+.form-checkbox-row input {
+  margin-top: 3px;
+  accent-color: var(--color-ink);
+}
+
+.form-actions-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.form-feedback {
+  padding: 20px;
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+/* ---------- Footer (DESIGN.md footer-landing exact structure) ---------- */
+.site-footer {
+  padding: 80px 0 56px;
+}
+
+.footer-columns {
+  display: grid;
+  grid-template-columns: 1.05fr 1fr;
+  gap: var(--footer-col-gap);
+  align-items: start;
+}
+
+.footer-statement-col {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 28px;
+}
+
+.footer-link-groups {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 32px;
+}
+
+.footer-col-heading {
+  color: var(--color-muted);
+  margin-bottom: 14px;
+}
+
+.footer-link-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.footer-link {
+  color: var(--color-ink);
+  font-size: 15px;
+  line-height: 21px;
+  letter-spacing: 0.075px;
+  transition: opacity 150ms ease;
+}
+
+.footer-link:hover {
+  opacity: 0.68;
+}
+
+.footer-bottom {
+  margin-top: 64px;
+  padding-top: 28px;
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.footer-brand-mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.footer-legal {
+  color: var(--color-ink);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.footer-legal-muted {
+  color: var(--color-muted);
+}
+
+/* ---------- Modals (Procedure Detail & Quick Quiz) ---------- */
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 60;
+  background-color: #18181B70;
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 24px;
+}
+
+.modal-panel {
+  width: 100%;
+  max-width: 680px;
+  max-height: 90vh;
+  overflow-y: auto;
+  background-color: var(--color-card-bg);
+  color: var(--color-ink);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-ambient);
+  padding: 28px;
+}
+
+.modal-header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 16px;
+}
+
+.modal-art-well {
+  margin-top: 20px;
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  aspect-ratio: 16 / 9;
+}
+
+.modal-art-well img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  filter: var(--art-filter);
+}
+
+.modal-section {
+  margin-top: 20px;
+}
+
+.modal-list {
+  list-style: none;
+  margin: 12px 0 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.modal-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  color: var(--color-muted);
+}
+
+.modal-list-dot {
+  color: var(--color-ink);
+  flex-shrink: 0;
+}
+
+.modal-meta-grid {
+  margin-top: 20px;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 12px;
+}
+
+.modal-meta-box {
+  padding: 14px 16px;
+  background-color: var(--color-surface-raised);
+  border-radius: var(--radius-lg);
+}
+
+.modal-footer {
+  margin-top: 24px;
+  padding-top: 20px;
+  border-top: 1px solid var(--color-hairline);
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+/* Quiz Options */
+.quiz-progress {
+  margin-top: 18px;
+  display: flex;
+  gap: 6px;
+}
+
+.quiz-bar-segment {
+  flex: 1;
+  height: 4px;
+  border-radius: var(--radius-full);
+  background-color: var(--color-surface-raised);
+  transition: background-color 200ms ease;
+}
+
+.quiz-bar-segment.is-done {
+  background-color: var(--color-ink);
+}
+
+.quiz-options {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.quiz-option-btn {
+  width: 100%;
+  text-align: left;
+  padding: 16px 18px;
+  background-color: var(--color-surface);
+  color: var(--color-ink);
+  border: 1px solid var(--color-hairline);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  transition: background-color 150ms ease, border-color 150ms ease;
+}
+
+.quiz-option-btn:hover {
+  background-color: var(--color-surface-raised);
+}
+
+.quiz-option-btn.is-selected {
+  background-color: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-text);
+  border-color: var(--color-btn-primary-bg);
+}
+
+/* ---------- Floating WhatsApp & Privacy Card ---------- */
+.whatsapp-fab {
+  position: fixed;
+  right: 24px;
+  bottom: 24px;
+  z-index: 35;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  height: 48px;
+  padding: 0 18px;
+  background-color: var(--color-btn-primary-bg);
+  color: var(--color-btn-primary-text);
+  border: 1px solid transparent;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-ambient);
+  font-size: 15px;
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.whatsapp-fab:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+}
+
+.whatsapp-fab:focus-visible {
+  outline: none;
+  border-color: var(--color-focus-ring);
+  box-shadow: var(--shadow-focus-neutral);
+}
+
+.privacy-card {
+  position: fixed;
+  left: 24px;
+  bottom: 24px;
+  z-index: 35;
+  width: min(360px, calc(100vw - 48px));
+  padding: 20px;
+  background-color: var(--color-card-bg);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-ambient);
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+
+.privacy-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.privacy-actions .btn-primary,
+.privacy-actions .btn-secondary {
+  flex: 1;
+  height: 42px;
+  padding: 0 14px;
+}
+
+/* ---------- Responsive Rules (DESIGN.md) ---------- */
+@media (max-width: 960px) {
+  .procedures-grid,
+  .payments-grid,
+  .testimonials-grid,
+  .metrics-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .journey-grid,
+  .diff-layout,
+  .contact-grid,
+  .footer-columns {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .diff-sticky {
+    position: static;
+  }
+
+  .journey-media-panel {
+    border-radius: var(--radius-2xl);
+    min-height: 360px;
+  }
+
+  .footer-columns {
+    gap: 56px;
+  }
+}
+
+@media (max-width: 768px) {
+  .nav-wrapper {
+    padding: 0 16px;
+  }
+
+  .nav-capsule {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .nav-links,
+  .nav-cta-compact {
+    display: none;
+  }
+
+  .nav-mobile-toggle {
+    display: inline-flex;
+  }
+
+  .hero-section {
+    padding: 118px 0 40px;
+  }
+
+  .hero-badges-row,
+  .hero-trust-strip,
+  .procedures-grid,
+  .payments-grid,
+  .testimonials-grid,
+  .metrics-grid,
+  .form-grid-2,
+  .modal-meta-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-link-groups {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 28px;
+  }
+
+  .footer-legal {
+    align-items: flex-start;
+  }
+
+  .contact-form-card {
+    padding: 24px;
+  }
+
+  .contact-info-row {
+    grid-template-columns: 1fr;
+    gap: 4px;
+  }
+
+  .whatsapp-fab-label {
+    display: none;
+  }
+
+  .whatsapp-fab {
+    padding: 0;
+    width: 48px;
+    justify-content: center;
+    right: 16px;
+    bottom: 16px;
+  }
+
+  .privacy-card {
+    left: 16px;
+    bottom: 76px;
+    width: calc(100vw - 32px);
+  }
+}
