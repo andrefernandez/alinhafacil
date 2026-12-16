@@ -99,7 +99,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({ open, onClose, initialTopi
         {!isSummaryStep && currentQuestion ? (
           <div style={{ marginTop: 24 }}>
             <div className="t-mono-label" style={{ color: 'var(--color-muted)' }}>
-              PERGUNTA 0{step + 1} DE 0{questions.length}
+              ETAPA 0{step + 1} DE 0{totalSteps}
             </div>
             <h4 className="t-title-md" style={{ marginTop: 10 }}>
               {currentQuestion.prompt}
@@ -125,7 +125,7 @@ export const QuizModal: React.FC<QuizModalProps> = ({ open, onClose, initialTopi
         ) : (
           <div style={{ marginTop: 24 }}>
             <div className="t-mono-label" style={{ color: 'var(--color-muted)' }}>
-              ETAPA FINAL · ENVIO DIRETO PARA A EQUIPE
+              ETAPA 0{totalSteps} DE 0{totalSteps} · ENVIO PARA A EQUIPE
             </div>
             <h4 className="t-title-md" style={{ marginTop: 10 }}>
               Deixe seu nome para agilizar o atendimento

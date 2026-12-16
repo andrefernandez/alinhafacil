@@ -81,11 +81,11 @@ export const SITE_CONTENT = {
     // Campos institucionais de referência (trocar pelos dados reais da clínica)
     emailPrimary: 'contato@alinhaface.com.br',
     emailSecondary: 'atendimento@alinhaface.com.br',
-    addressLine1: 'Av. Paulista, 0000, Conjunto 000 (editar)',
+    addressLine1: 'Alameda dos Especialistas, 185, Sala 1216',
     addressLine2: 'São Paulo – SP',
     hours: 'Segunda a sexta, das 9h às 18h',
     legalLine: '© 2026 Alinha Face · Cirurgia e Traumatologia Bucomaxilofacial · Brasil',
-    croNote: 'CRO-SP / Equipe Bucomaxilofacial (editar registro)',
+    croNote: 'Equipe de Cirurgia e Traumatologia Bucomaxilofacial',
   },
 
   nav: [
@@ -241,14 +241,14 @@ export const SITE_CONTENT = {
       id: 'artroscopia-atm',
       title: 'Artroscopia e Infiltração da ATM',
       category: 'ATM',
-      subtitle: 'ATM · Minimamente Invasivo (editar)',
+      subtitle: 'ATM · Minimamente Invasivo',
       code: 'PROC · 04',
       image: 'art/art-artroscopia.jpg',
       imageAlt: 'Ilustração isométrica de microacesso artroscópico na articulação',
       summary:
         'Técnicas de microacesso e viscossuplementação articular voltadas à redução de inflamação, melhora da mobilidade e proteção da cartilagem.',
       whatIs:
-        'Procedimento minimamente invasivo guiado por microcâmera ou infiltração intra-articular direcionada (texto de referência editável).',
+        'Procedimento minimamente invasivo guiado por microcâmera ou infiltração intra-articular direcionada.',
       objective:
         'Reduzir aderências e inflamações intra-articulares, melhorar a abertura bucal e acelerar o controle da dor sem cirurgias abertas.',
       highlights: [
@@ -292,7 +292,7 @@ export const SITE_CONTENT = {
       summary:
         'Mapeamento tomográfico e simulação milimétrica pré-operatória que garante previsibilidade clínica, estética e funcional antes da cirurgia.',
       whatIs:
-        'Integração entre tomografia computadorizada, escaneamento intraoral e software cirúrgico 3D (texto de referência editável).',
+        'Integração entre tomografia computadorizada, escaneamento intraoral e software cirúrgico 3D.',
       objective:
         'Visualizar cada movimentação óssea com precisão milimétrica antes do centro cirúrgico, reduzindo tempo operatório e aumentando a segurança.',
       highlights: [
@@ -484,7 +484,7 @@ export const SITE_CONTENT = {
 
   quiz: {
     eyebrow: 'Avaliação gratuita · Alinha Face',
-    title: 'Triagem rápida em 4 passos',
+    title: 'Triagem rápida em 4 etapas',
     subtitle:
       'Responda às perguntas abaixo para direcionarmos o atendimento certo no WhatsApp da nossa equipe.',
     questions: [

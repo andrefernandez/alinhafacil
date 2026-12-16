@@ -392,7 +392,7 @@ export function App() {
                       className="btn-primary"
                       onClick={() => openQuiz(currentJourney.title)}
                     >
-                      Agendar etapa 01
+                      Agendar avaliação
                     </button>
                   </div>
                 </div>
